@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Tutu
 
-<!--
-**ttu89093-commits/ttu89093-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie builder from China. I design and ship small, sharp tools with AI agents — and I benchmark everything.
 
-Here are some ideas to get you started:
+## Current projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ff-bench](https://github.com/ttu89093-commits/ff-bench)** — Parallel video face-swap pipeline & benchmark suite. Multi-process ONNX Runtime inference with checkpoint resume and strict quality gates (identity similarity, SSIM, PSNR).
+- **[trending-digest](https://github.com/ttu89093-commits/trending-digest)** — Turns GitHub Trending into Chinese analysis reports: license red-lines, activity and deployability grades. Pure Python stdlib, zero dependencies.
+
+## Focus areas
+
+AI-agent tooling · video processing · developer utilities · Python
+
+## Elsewhere
+
+- X — [@tutuqto5](https://x.com/tutuqto5)
